@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-02T18:04:00+08:00",
- "as_of": "2026-12-02",
+ "generated": "2026-12-03T18:08:44+08:00",
+ "as_of": "2026-12-03",
  "oos_start": "2026-08-21",
  "backtest_reference": {
   "win_rate": 51.5,
@@ -40,9 +40,9 @@
   ]
  },
  "stats": {
-  "oos_total": 38,
+  "oos_total": 39,
   "oos_filled": 38,
-  "oos_pending": 0,
+  "oos_pending": 1,
   "win_rate": 47.4,
   "mean_excess": -0.308,
   "median_excess": -0.073,
@@ -289,6 +289,52 @@
   "subindustry": "細產業"
  },
  "signals": [
+  {
+   "date": "2026-12-03",
+   "signal_type": "il",
+   "level": "subindustry",
+   "group_id": "subindustry:36:C023313",
+   "group_name": "資訊安全",
+   "members": [
+    "中華資安 7765",
+    "安碁資訊 6690",
+    "奧義賽博-KY創 7823",
+    "中湛 6236"
+   ],
+   "rs_ratio": 101.05,
+   "rs_momentum": 103.4,
+   "turnover_heat": 1.384,
+   "breadth_up20": 0.5,
+   "trailing_excess20": 15.354,
+   "improving_days": 1,
+   "breadth_slope5": 0.0,
+   "days_since_prev_il": 32,
+   "excess_eqw_5": null,
+   "excess_eqw_lag1_5": null,
+   "excess_eqw_10": null,
+   "excess_eqw_lag1_10": null,
+   "excess_eqw_20": null,
+   "excess_eqw_lag1_20": null,
+   "excess_twii_5": null,
+   "excess_twii_lag1_5": null,
+   "excess_twii_10": null,
+   "excess_twii_lag1_10": null,
+   "excess_twii_20": null,
+   "excess_twii_lag1_20": null,
+   "shadow_tickers": [
+    "7765.TW",
+    "6690.TWO",
+    "7823.TW"
+   ],
+   "shadow_gross_5": null,
+   "shadow_net_5": null,
+   "shadow_gross_10": null,
+   "shadow_net_10": null,
+   "shadow_gross_20": null,
+   "shadow_net_20": null,
+   "win": null,
+   "filled_at": null
+  },
   {
    "date": "2026-11-24",
    "signal_type": "wl",
