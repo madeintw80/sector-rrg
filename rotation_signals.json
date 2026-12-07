@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-06T18:04:12+08:00",
- "as_of": "2026-12-04",
+ "generated": "2026-12-07T18:06:04+08:00",
+ "as_of": "2026-12-07",
  "oos_start": "2026-08-21",
  "backtest_reference": {
   "win_rate": 51.5,
@@ -40,9 +40,9 @@
   ]
  },
  "stats": {
-  "oos_total": 43,
+  "oos_total": 44,
   "oos_filled": 38,
-  "oos_pending": 5,
+  "oos_pending": 6,
   "win_rate": 47.4,
   "mean_excess": -0.308,
   "median_excess": -0.073,
@@ -289,6 +289,52 @@
   "subindustry": "細產業"
  },
  "signals": [
+  {
+   "date": "2026-12-07",
+   "signal_type": "il",
+   "level": "subindustry",
+   "group_id": "subindustry:30:C023368",
+   "group_name": "應用軟體",
+   "members": [
+    "訊連 5203",
+    "勤崴國際 6516",
+    "嘉實 3158",
+    "三竹 8284"
+   ],
+   "rs_ratio": 100.91,
+   "rs_momentum": 104.38,
+   "turnover_heat": 2.798,
+   "breadth_up20": 0.75,
+   "trailing_excess20": 10.781,
+   "improving_days": 1,
+   "breadth_slope5": 0.5,
+   "days_since_prev_il": 36,
+   "excess_eqw_5": null,
+   "excess_eqw_lag1_5": null,
+   "excess_eqw_10": null,
+   "excess_eqw_lag1_10": null,
+   "excess_eqw_20": null,
+   "excess_eqw_lag1_20": null,
+   "excess_twii_5": null,
+   "excess_twii_lag1_5": null,
+   "excess_twii_10": null,
+   "excess_twii_lag1_10": null,
+   "excess_twii_20": null,
+   "excess_twii_lag1_20": null,
+   "shadow_tickers": [
+    "5203.TW",
+    "6516.TWO",
+    "3158.TWO"
+   ],
+   "shadow_gross_5": null,
+   "shadow_net_5": null,
+   "shadow_gross_10": null,
+   "shadow_net_10": null,
+   "shadow_gross_20": null,
+   "shadow_net_20": null,
+   "win": null,
+   "filled_at": null
+  },
   {
    "date": "2026-12-04",
    "signal_type": "il",
