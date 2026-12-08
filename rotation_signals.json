@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-07T18:06:04+08:00",
- "as_of": "2026-12-07",
+ "generated": "2026-12-08T18:05:01+08:00",
+ "as_of": "2026-12-08",
  "oos_start": "2026-08-21",
  "backtest_reference": {
   "win_rate": 51.5,
@@ -192,9 +192,9 @@
      "mean": -1.083
     },
     "excess_eqw_10": {
-     "filled": 65,
-     "win_rate": 36.9,
-     "mean": -1.173
+     "filled": 66,
+     "win_rate": 37.9,
+     "mean": -0.953
     },
     "excess_eqw_lag1_10": {
      "filled": 65,
@@ -222,9 +222,9 @@
      "mean": -1.814
     },
     "excess_twii_10": {
-     "filled": 65,
-     "win_rate": 36.9,
-     "mean": -1.043
+     "filled": 66,
+     "win_rate": 37.9,
+     "mean": -0.761
     },
     "excess_twii_lag1_10": {
      "filled": 65,
@@ -653,13 +653,13 @@
    "days_since_prev_il": 25,
    "excess_eqw_5": 6.172,
    "excess_eqw_lag1_5": -2.1779,
-   "excess_eqw_10": null,
+   "excess_eqw_10": 13.3763,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 4.9031,
    "excess_twii_lag1_5": -4.1036,
-   "excess_twii_10": null,
+   "excess_twii_10": 17.5575,
    "excess_twii_lag1_10": null,
    "excess_twii_20": null,
    "excess_twii_lag1_20": null,
