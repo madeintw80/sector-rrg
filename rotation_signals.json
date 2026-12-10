@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-09T18:04:35+08:00",
- "as_of": "2026-12-09",
+ "generated": "2026-12-10T18:04:21+08:00",
+ "as_of": "2026-12-10",
  "oos_start": "2026-08-21",
  "backtest_reference": {
   "win_rate": 51.5,
@@ -41,11 +41,11 @@
  },
  "stats": {
   "oos_total": 44,
-  "oos_filled": 38,
-  "oos_pending": 6,
-  "win_rate": 47.4,
-  "mean_excess": -0.308,
-  "median_excess": -0.073,
+  "oos_filled": 39,
+  "oos_pending": 5,
+  "win_rate": 48.7,
+  "mean_excess": 0.116,
+  "median_excess": -0.043,
   "extra": {
    "excess_eqw_lag1_5": {
     "filled": 38,
@@ -73,9 +73,9 @@
     "mean": -1.051
    },
    "excess_twii_5": {
-    "filled": 38,
-    "win_rate": 60.5,
-    "mean": 0.084
+    "filled": 39,
+    "win_rate": 61.5,
+    "mean": 0.692
    },
    "excess_twii_lag1_5": {
     "filled": 38,
@@ -202,9 +202,9 @@
      "mean": -2.061
     },
     "excess_eqw_20": {
-     "filled": 56,
-     "win_rate": 33.9,
-     "mean": -2.616
+     "filled": 57,
+     "win_rate": 35.1,
+     "mean": -2.252
     },
     "excess_eqw_lag1_20": {
      "filled": 56,
@@ -232,9 +232,9 @@
      "mean": -1.977
     },
     "excess_twii_20": {
-     "filled": 56,
-     "win_rate": 35.7,
-     "mean": -2.371
+     "filled": 57,
+     "win_rate": 36.8,
+     "mean": -1.923
     },
     "excess_twii_lag1_20": {
      "filled": 56,
@@ -605,13 +605,13 @@
    "improving_days": 1,
    "breadth_slope5": 0.0,
    "days_since_prev_il": 32,
-   "excess_eqw_5": null,
+   "excess_eqw_5": 16.2345,
    "excess_eqw_lag1_5": null,
    "excess_eqw_10": null,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
-   "excess_twii_5": null,
+   "excess_twii_5": 23.7613,
    "excess_twii_lag1_5": null,
    "excess_twii_10": null,
    "excess_twii_lag1_10": null,
@@ -628,8 +628,8 @@
    "shadow_net_10": null,
    "shadow_gross_20": null,
    "shadow_net_20": null,
-   "win": null,
-   "filled_at": null
+   "win": true,
+   "filled_at": "2026-12-10"
   },
   {
    "date": "2026-11-24",
@@ -1147,13 +1147,13 @@
    "excess_eqw_lag1_5": -0.5808,
    "excess_eqw_10": 2.077,
    "excess_eqw_lag1_10": -3.884,
-   "excess_eqw_20": null,
+   "excess_eqw_20": 18.1123,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 4.1649,
    "excess_twii_lag1_5": 2.0224,
    "excess_twii_10": 1.8318,
    "excess_twii_lag1_10": -4.9478,
-   "excess_twii_20": null,
+   "excess_twii_20": 23.158,
    "excess_twii_lag1_20": null,
    "shadow_tickers": [
     "6697.TWO",
