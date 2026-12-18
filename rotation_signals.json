@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-17T18:04:19+08:00",
- "as_of": "2026-12-17",
+ "generated": "2026-12-18T18:04:18+08:00",
+ "as_of": "2026-12-18",
  "oos_start": "2026-08-21",
  "backtest_reference": {
   "win_rate": 51.5,
@@ -53,14 +53,14 @@
     "mean": -0.072
    },
    "excess_eqw_10": {
-    "filled": 39,
-    "win_rate": 41.0,
-    "mean": -0.428
+    "filled": 43,
+    "win_rate": 46.5,
+    "mean": 0.456
    },
    "excess_eqw_lag1_10": {
-    "filled": 38,
-    "win_rate": 39.5,
-    "mean": -1.214
+    "filled": 39,
+    "win_rate": 41.0,
+    "mean": -0.687
    },
    "excess_eqw_20": {
     "filled": 38,
@@ -83,14 +83,14 @@
     "mean": 0.533
    },
    "excess_twii_10": {
-    "filled": 39,
-    "win_rate": 46.2,
-    "mean": 0.083
+    "filled": 43,
+    "win_rate": 51.2,
+    "mean": 1.368
    },
    "excess_twii_lag1_10": {
-    "filled": 38,
-    "win_rate": 47.4,
-    "mean": -0.657
+    "filled": 39,
+    "win_rate": 48.7,
+    "mean": -0.009
    },
    "excess_twii_20": {
     "filled": 38,
@@ -174,7 +174,7 @@
    }
   },
   "wl": {
-   "total": 67,
+   "total": 69,
    "t0": {
     "filled": 67,
     "win_rate": 53.7,
@@ -192,9 +192,9 @@
      "mean": -1.073
     },
     "excess_eqw_10": {
-     "filled": 66,
-     "win_rate": 37.9,
-     "mean": -0.953
+     "filled": 67,
+     "win_rate": 37.3,
+     "mean": -0.994
     },
     "excess_eqw_lag1_10": {
      "filled": 66,
@@ -222,9 +222,9 @@
      "mean": -1.748
     },
     "excess_twii_10": {
-     "filled": 66,
-     "win_rate": 37.9,
-     "mean": -0.761
+     "filled": 67,
+     "win_rate": 38.8,
+     "mean": -0.741
     },
     "excess_twii_lag1_10": {
      "filled": 66,
@@ -251,10 +251,10 @@
     "mean_gross": -0.497,
     "mean_net": -0.947,
     "h10": {
-     "filled": 37,
-     "win_rate": 37.8,
-     "mean_gross": -1.652,
-     "mean_net": -2.102
+     "filled": 38,
+     "win_rate": 39.5,
+     "mean_gross": -0.997,
+     "mean_net": -1.447
     },
     "h20": {
      "filled": 37,
@@ -289,6 +289,104 @@
   "subindustry": "細產業"
  },
  "signals": [
+  {
+   "date": "2026-12-18",
+   "signal_type": "wl",
+   "level": "subindustry",
+   "group_id": "subindustry:24:C023391",
+   "group_name": "DRAM模組",
+   "members": [
+    "威剛 3260",
+    "創見 2451",
+    "十銓 4967",
+    "宇瞻 8271",
+    "凌航 3135",
+    "廣穎電通 4973",
+    "品安 8088",
+    "福懋科 8131"
+   ],
+   "rs_ratio": 104.71,
+   "rs_momentum": 100.97,
+   "turnover_heat": 1.586,
+   "breadth_up20": 0.875,
+   "trailing_excess20": 8.182,
+   "improving_days": 0,
+   "breadth_slope5": 0.875,
+   "days_since_prev_il": 6,
+   "excess_eqw_5": null,
+   "excess_eqw_lag1_5": null,
+   "excess_eqw_10": null,
+   "excess_eqw_lag1_10": null,
+   "excess_eqw_20": null,
+   "excess_eqw_lag1_20": null,
+   "excess_twii_5": null,
+   "excess_twii_lag1_5": null,
+   "excess_twii_10": null,
+   "excess_twii_lag1_10": null,
+   "excess_twii_20": null,
+   "excess_twii_lag1_20": null,
+   "shadow_tickers": [
+    "3260.TWO",
+    "2451.TW",
+    "4967.TW"
+   ],
+   "shadow_gross_5": null,
+   "shadow_net_5": null,
+   "shadow_gross_10": null,
+   "shadow_net_10": null,
+   "shadow_gross_20": null,
+   "shadow_net_20": null,
+   "win": null,
+   "filled_at": null,
+   "weakening_days": 2
+  },
+  {
+   "date": "2026-12-18",
+   "signal_type": "wl",
+   "level": "subindustry",
+   "group_id": "subindustry:24:C023199",
+   "group_name": "MCU",
+   "members": [
+    "雅特力-KY 6907",
+    "應廣 6716",
+    "九齊 6494",
+    "笙泉 3122"
+   ],
+   "rs_ratio": 102.69,
+   "rs_momentum": 100.3,
+   "turnover_heat": 1.611,
+   "breadth_up20": 0.75,
+   "trailing_excess20": 2.507,
+   "improving_days": 0,
+   "breadth_slope5": 0.75,
+   "days_since_prev_il": 8,
+   "excess_eqw_5": null,
+   "excess_eqw_lag1_5": null,
+   "excess_eqw_10": null,
+   "excess_eqw_lag1_10": null,
+   "excess_eqw_20": null,
+   "excess_eqw_lag1_20": null,
+   "excess_twii_5": null,
+   "excess_twii_lag1_5": null,
+   "excess_twii_10": null,
+   "excess_twii_lag1_10": null,
+   "excess_twii_20": null,
+   "excess_twii_lag1_20": null,
+   "shadow_tickers": [
+    "6907.TWO",
+    "6716.TWO",
+    "6494.TWO"
+   ],
+   "shadow_gross_5": null,
+   "shadow_net_5": null,
+   "shadow_gross_10": null,
+   "shadow_net_10": null,
+   "shadow_gross_20": null,
+   "shadow_net_20": null,
+   "win": null,
+   "filled_at": null,
+   "weakening_days": 3
+  },
   {
    "date": "2026-12-07",
    "signal_type": "il",
@@ -361,13 +459,13 @@
    "days_since_prev_il": 34,
    "excess_eqw_5": 2.3434,
    "excess_eqw_lag1_5": 3.9473,
-   "excess_eqw_10": null,
+   "excess_eqw_10": 4.0695,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 8.7409,
    "excess_twii_lag1_5": 7.0717,
-   "excess_twii_10": null,
+   "excess_twii_10": 8.667,
    "excess_twii_lag1_10": null,
    "excess_twii_20": null,
    "excess_twii_lag1_20": null,
@@ -411,13 +509,13 @@
    "days_since_prev_il": 13,
    "excess_eqw_5": 2.2223,
    "excess_eqw_lag1_5": 2.412,
-   "excess_eqw_10": null,
+   "excess_eqw_10": 8.4682,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 8.6122,
    "excess_twii_lag1_5": 5.4903,
-   "excess_twii_10": null,
+   "excess_twii_10": 13.2601,
    "excess_twii_lag1_10": null,
    "excess_twii_20": null,
    "excess_twii_lag1_20": null,
@@ -461,13 +559,13 @@
    "days_since_prev_il": 13,
    "excess_eqw_5": 5.5297,
    "excess_eqw_lag1_5": 9.2784,
-   "excess_eqw_10": null,
+   "excess_eqw_10": 21.3629,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 12.1264,
    "excess_twii_lag1_5": 12.5631,
-   "excess_twii_10": null,
+   "excess_twii_10": 26.7244,
    "excess_twii_lag1_10": null,
    "excess_twii_20": null,
    "excess_twii_lag1_20": null,
@@ -510,13 +608,13 @@
    "days_since_prev_il": 15,
    "excess_eqw_5": -0.5241,
    "excess_eqw_lag1_5": -0.3827,
-   "excess_eqw_10": null,
+   "excess_eqw_10": -3.6774,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 5.6941,
    "excess_twii_lag1_5": 2.6116,
-   "excess_twii_10": null,
+   "excess_twii_10": 0.5779,
    "excess_twii_lag1_10": null,
    "excess_twii_20": null,
    "excess_twii_lag1_20": null,
@@ -561,13 +659,13 @@
    "days_since_prev_il": 35,
    "excess_eqw_5": 1.2933,
    "excess_eqw_lag1_5": 3.3021,
-   "excess_eqw_10": null,
+   "excess_eqw_10": 2.4039,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 7.6251,
    "excess_twii_lag1_5": 6.4071,
-   "excess_twii_10": null,
+   "excess_twii_10": 6.9279,
    "excess_twii_lag1_10": null,
    "excess_twii_20": null,
    "excess_twii_lag1_20": null,
@@ -608,13 +706,13 @@
    "excess_eqw_5": 16.2345,
    "excess_eqw_lag1_5": 5.8302,
    "excess_eqw_10": 32.8744,
-   "excess_eqw_lag1_10": null,
+   "excess_eqw_lag1_10": 19.3401,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 23.7613,
    "excess_twii_lag1_5": 12.4457,
    "excess_twii_10": 41.3927,
-   "excess_twii_lag1_10": null,
+   "excess_twii_lag1_10": 24.6123,
    "excess_twii_20": null,
    "excess_twii_lag1_20": null,
    "shadow_tickers": [
@@ -624,8 +722,8 @@
    ],
    "shadow_gross_5": 3.5203,
    "shadow_net_5": 3.0703,
-   "shadow_gross_10": null,
-   "shadow_net_10": null,
+   "shadow_gross_10": 23.2431,
+   "shadow_net_10": 22.7931,
    "shadow_gross_20": null,
    "shadow_net_20": null,
    "win": true,
