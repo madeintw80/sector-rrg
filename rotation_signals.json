@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated": "2026-12-28T18:04:22+08:00",
- "as_of": "2026-12-28",
+ "generated": "2026-12-29T18:05:45+08:00",
+ "as_of": "2026-12-29",
  "oos_start": "2026-08-21",
  "backtest_reference": {
   "win_rate": 51.5,
@@ -176,20 +176,20 @@
   "wl": {
    "total": 120,
    "t0": {
-    "filled": 69,
-    "win_rate": 55.1,
-    "mean": 0.2
+    "filled": 71,
+    "win_rate": 54.9,
+    "mean": 0.188
    },
    "t1": {
-    "filled": 67,
-    "win_rate": 41.8,
-    "mean": -1.073
+    "filled": 69,
+    "win_rate": 42.0,
+    "mean": -0.961
    },
    "extra": {
     "excess_eqw_lag1_5": {
-     "filled": 67,
-     "win_rate": 41.8,
-     "mean": -1.073
+     "filled": 69,
+     "win_rate": 42.0,
+     "mean": -0.961
     },
     "excess_eqw_10": {
      "filled": 67,
@@ -212,14 +212,14 @@
      "mean": -1.464
     },
     "excess_twii_5": {
-     "filled": 69,
-     "win_rate": 55.1,
-     "mean": 0.228
+     "filled": 71,
+     "win_rate": 56.3,
+     "mean": 0.274
     },
     "excess_twii_lag1_5": {
-     "filled": 67,
-     "win_rate": 37.3,
-     "mean": -1.748
+     "filled": 69,
+     "win_rate": 39.1,
+     "mean": -1.554
     },
     "excess_twii_10": {
      "filled": 67,
@@ -264,10 +264,10 @@
     }
    },
    "wl": {
-    "filled": 67,
-    "win_rate": 34.3,
-    "mean_gross": -3.411,
-    "mean_net": -3.861,
+    "filled": 69,
+    "win_rate": 36.2,
+    "mean_gross": -3.15,
+    "mean_net": -3.6,
     "h10": {
      "filled": 67,
      "win_rate": 22.4,
@@ -3564,13 +3564,13 @@
    "improving_days": 0,
    "breadth_slope5": 0.6,
    "days_since_prev_il": 33,
-   "excess_eqw_5": null,
+   "excess_eqw_5": 0.2539,
    "excess_eqw_lag1_5": null,
    "excess_eqw_10": null,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
-   "excess_twii_5": null,
+   "excess_twii_5": 2.3562,
    "excess_twii_lag1_5": null,
    "excess_twii_10": null,
    "excess_twii_lag1_10": null,
@@ -3587,8 +3587,8 @@
    "shadow_net_10": null,
    "shadow_gross_20": null,
    "shadow_net_20": null,
-   "win": null,
-   "filled_at": null,
+   "win": true,
+   "filled_at": "2026-12-29",
    "weakening_days": 7
   },
   {
@@ -3615,13 +3615,13 @@
    "improving_days": 0,
    "breadth_slope5": 0.4737,
    "days_since_prev_il": 23,
-   "excess_eqw_5": null,
+   "excess_eqw_5": -0.7302,
    "excess_eqw_lag1_5": null,
    "excess_eqw_10": null,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
-   "excess_twii_5": null,
+   "excess_twii_5": 1.3515,
    "excess_twii_lag1_5": null,
    "excess_twii_10": null,
    "excess_twii_lag1_10": null,
@@ -3638,8 +3638,8 @@
    "shadow_net_10": null,
    "shadow_gross_20": null,
    "shadow_net_20": null,
-   "win": null,
-   "filled_at": null,
+   "win": false,
+   "filled_at": "2026-12-29",
    "weakening_days": 7
   },
   {
@@ -3667,13 +3667,13 @@
    "breadth_slope5": 0.875,
    "days_since_prev_il": 6,
    "excess_eqw_5": 0.1266,
-   "excess_eqw_lag1_5": null,
+   "excess_eqw_lag1_5": -1.0926,
    "excess_eqw_10": null,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 1.4432,
-   "excess_twii_lag1_5": null,
+   "excess_twii_lag1_5": 0.9815,
    "excess_twii_10": null,
    "excess_twii_lag1_10": null,
    "excess_twii_20": null,
@@ -3683,8 +3683,8 @@
     "2451.TW",
     "4967.TW"
    ],
-   "shadow_gross_5": null,
-   "shadow_net_5": null,
+   "shadow_gross_5": 0.8263,
+   "shadow_net_5": 0.3763,
    "shadow_gross_10": null,
    "shadow_net_10": null,
    "shadow_gross_20": null,
@@ -3714,13 +3714,13 @@
    "breadth_slope5": 0.75,
    "days_since_prev_il": 8,
    "excess_eqw_5": 6.7088,
-   "excess_eqw_lag1_5": null,
+   "excess_eqw_lag1_5": 6.6679,
    "excess_eqw_10": null,
    "excess_eqw_lag1_10": null,
    "excess_eqw_20": null,
    "excess_eqw_lag1_20": null,
    "excess_twii_5": 8.112,
-   "excess_twii_lag1_5": null,
+   "excess_twii_lag1_5": 8.9048,
    "excess_twii_10": null,
    "excess_twii_lag1_10": null,
    "excess_twii_20": null,
@@ -3730,8 +3730,8 @@
     "6716.TWO",
     "6494.TWO"
    ],
-   "shadow_gross_5": null,
-   "shadow_net_5": null,
+   "shadow_gross_5": 10.3278,
+   "shadow_net_5": 9.8778,
    "shadow_gross_10": null,
    "shadow_net_10": null,
    "shadow_gross_20": null,
