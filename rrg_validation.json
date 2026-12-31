@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T07:15:02+08:00",
-  "as_of": "2026-11-30",
+  "generated_at": "2027-01-01T07:14:38+08:00",
+  "as_of": "2026-12-31",
   "data_window": {
-    "start": "2023-11-30",
-    "end": "2026-11-30",
+    "start": "2024-01-02",
+    "end": "2026-12-31",
     "trading_days": 727
   },
   "scope": {
-    "formal_categories": 275,
+    "formal_categories": 276,
     "methods": 4,
     "taxonomy_type": "current_snapshot"
   },
@@ -28,189 +28,189 @@
     "bullish_state_20d": [
       {
         "method": "A_1d_capped",
-        "sample": 79442,
-        "excess_win_rate": 37.10505777800156,
-        "excess_mean": -1.586584343773239,
-        "excess_median": -2.7422558358609184,
-        "excess_min": -52.300738243778675
+        "sample": 80150,
+        "excess_win_rate": 36.73237679351217,
+        "excess_mean": -1.6358473022862896,
+        "excess_median": -2.8626888751655866,
+        "excess_min": -52.30073824377871
       },
       {
         "method": "B_20d_capped",
-        "sample": 79552,
-        "excess_win_rate": 35.69237731295253,
-        "excess_mean": -1.8632829624012817,
-        "excess_median": -2.8764600091347683,
-        "excess_min": -53.978647098692264
+        "sample": 80256,
+        "excess_win_rate": 35.363088118022326,
+        "excess_mean": -1.90520834843926,
+        "excess_median": -2.960752488484386,
+        "excess_min": -53.97864709869224
       },
       {
         "method": "C_equal",
-        "sample": 79878,
-        "excess_win_rate": 33.80780690553094,
-        "excess_mean": -1.9017437536973045,
-        "excess_median": -2.551990626269185,
-        "excess_min": -51.54758564912561
+        "sample": 80563,
+        "excess_win_rate": 33.2609262316448,
+        "excess_mean": -1.9622750135619298,
+        "excess_median": -2.6425476928342073,
+        "excess_min": -51.54758564912563
       },
       {
         "method": "D_legacy_uncapped",
-        "sample": 79524,
-        "excess_win_rate": 36.919672048689705,
-        "excess_mean": -1.5403708139368306,
-        "excess_median": -3.038554129844684,
-        "excess_min": -72.227846976534
+        "sample": 80169,
+        "excess_win_rate": 36.56525589691776,
+        "excess_mean": -1.5896964217266476,
+        "excess_median": -3.143353115073233,
+        "excess_min": -72.22784854603672
       }
     ],
     "weight_stability": [
       {
         "method": "A_1d_capped",
-        "days": 199650,
-        "mean_members": 5.156493864262459,
-        "mean_max_weight": 0.4476322369576309,
+        "days": 200376,
+        "mean_members": 5.144044196909809,
+        "mean_max_weight": 0.44834519079035845,
         "max_weight": 0.5000000000000001,
-        "mean_selection_churn": 0.07578683930580439,
-        "mean_weight_turnover": 0.1393887603154038,
-        "p90_weight_turnover": 0.28666307198109237
+        "mean_selection_churn": 0.07523049654947986,
+        "mean_weight_turnover": 0.13798439315476263,
+        "p90_weight_turnover": 0.28476011702300824
       },
       {
         "method": "B_20d_capped",
-        "days": 199650,
-        "mean_members": 5.156493864262459,
-        "mean_max_weight": 0.4331400052930979,
+        "days": 200376,
+        "mean_members": 5.144044196909809,
+        "mean_max_weight": 0.43409882313899256,
         "max_weight": 0.5000000000000002,
-        "mean_selection_churn": 0.010493879917221833,
-        "mean_weight_turnover": 0.015463721234107865,
-        "p90_weight_turnover": 0.031639165727987285
+        "mean_selection_churn": 0.010254541850210958,
+        "mean_weight_turnover": 0.015238942524744451,
+        "p90_weight_turnover": 0.031091334025074222
       },
       {
         "method": "C_equal",
-        "days": 199650,
-        "mean_members": 17.65740045078888,
-        "mean_max_weight": 0.14891335274034848,
+        "days": 200376,
+        "mean_members": 17.64039106479818,
+        "mean_max_weight": 0.14971675479795668,
         "max_weight": 0.3333333333333333,
-        "mean_selection_churn": 8.997178001005898e-05,
-        "mean_weight_turnover": 8.997178001005898e-05,
+        "mean_selection_churn": 0.00011050813458891084,
+        "mean_weight_turnover": 0.00011050813458891084,
         "p90_weight_turnover": 0.0
       },
       {
         "method": "D_legacy_uncapped",
-        "days": 199650,
-        "mean_members": 5.156493864262459,
-        "mean_max_weight": 0.5838706439072698,
+        "days": 200376,
+        "mean_members": 5.144044196909809,
+        "mean_max_weight": 0.5858814419538647,
         "max_weight": 1.0,
-        "mean_selection_churn": 0.07578683930580439,
-        "mean_weight_turnover": 0.16505112135283823,
-        "p90_weight_turnover": 0.3289519930009524
+        "mean_selection_churn": 0.07523049654947986,
+        "mean_weight_turnover": 0.16353741191061963,
+        "p90_weight_turnover": 0.3266224648420391
       }
     ],
     "hot_confirmation_20d": [
       {
         "method": "A_1d_capped",
         "confirmation": "confirmed",
-        "sample": 6690,
-        "excess_win_rate": 40.86696562032885,
-        "excess_mean": -0.8999548754458534,
-        "excess_median": -2.2338510466370365,
+        "sample": 6485,
+        "excess_win_rate": 41.12567463377024,
+        "excess_mean": -0.7991891872074633,
+        "excess_median": -2.305877550942659,
         "excess_min": -45.32375691657569
       },
       {
         "method": "A_1d_capped",
         "confirmation": "unconfirmed",
-        "sample": 72752,
-        "excess_win_rate": 36.75912689685507,
-        "excess_mean": -1.649724204438378,
-        "excess_median": -2.782438078503968,
-        "excess_min": -52.300738243778675
+        "sample": 73665,
+        "excess_win_rate": 36.34561867915564,
+        "excess_mean": -1.7095013832784323,
+        "excess_median": -2.8952588962484094,
+        "excess_min": -52.30073824377871
       },
       {
         "method": "B_20d_capped",
         "confirmation": "confirmed",
-        "sample": 6624,
-        "excess_win_rate": 40.71557971014493,
-        "excess_mean": -1.011160783578921,
-        "excess_median": -2.1946034354102304,
+        "sample": 6419,
+        "excess_win_rate": 40.70727527652282,
+        "excess_mean": -0.9360855718213784,
+        "excess_median": -2.301777381952741,
         "excess_min": -46.57254080200072
       },
       {
         "method": "B_20d_capped",
         "confirmation": "unconfirmed",
-        "sample": 72928,
-        "excess_win_rate": 35.23612329969284,
-        "excess_mean": -1.9406806328779067,
-        "excess_median": -2.9161239339651255,
-        "excess_min": -53.978647098692264
+        "sample": 73837,
+        "excess_win_rate": 34.89849262564839,
+        "excess_mean": -1.9894587798369356,
+        "excess_median": -3.000984167337939,
+        "excess_min": -53.97864709869224
       },
       {
         "method": "C_equal",
         "confirmation": "confirmed",
-        "sample": 6359,
-        "excess_win_rate": 41.61031608743513,
-        "excess_mean": -0.7658581856621451,
-        "excess_median": -1.676562033892226,
-        "excess_min": -43.177084705169975
+        "sample": 6129,
+        "excess_win_rate": 40.90389949420786,
+        "excess_mean": -0.7837427080922171,
+        "excess_median": -1.8593786864138484,
+        "excess_min": -43.17708470516995
       },
       {
         "method": "C_equal",
         "confirmation": "unconfirmed",
-        "sample": 73519,
-        "excess_win_rate": 33.132931623117834,
-        "excess_mean": -1.9999917756662595,
-        "excess_median": -2.6125025953218195,
-        "excess_min": -51.54758564912561
+        "sample": 74434,
+        "excess_win_rate": 32.63159308917968,
+        "excess_mean": -2.0593170172191817,
+        "excess_median": -2.692451842180077,
+        "excess_min": -51.54758564912563
       },
       {
         "method": "D_legacy_uncapped",
         "confirmation": "confirmed",
-        "sample": 6662,
-        "excess_win_rate": 40.63344341038727,
-        "excess_mean": -0.8932504600879767,
-        "excess_median": -2.5990532565346447,
-        "excess_min": -64.87581465308256
+        "sample": 6446,
+        "excess_win_rate": 40.92460440583308,
+        "excess_mean": -0.7915883600232907,
+        "excess_median": -2.656907554611909,
+        "excess_min": -64.70235728430936
       },
       {
         "method": "D_legacy_uncapped",
         "confirmation": "unconfirmed",
-        "sample": 72862,
-        "excess_win_rate": 36.58011034558481,
-        "excess_mean": -1.5995390469985231,
-        "excess_median": -3.0706088011302257,
-        "excess_min": -72.227846976534
+        "sample": 73723,
+        "excess_win_rate": 36.184094515958385,
+        "excess_mean": -1.6594793194076947,
+        "excess_median": -3.166550575634286,
+        "excess_min": -72.22784854603672
       }
     ],
     "quadrant_state_20d_current_A": [
       {
         "method": "A_1d_capped",
         "state": "Improving",
-        "sample": 47135,
-        "excess_win_rate": 35.10766946006152,
-        "excess_mean": -1.9135339100456226,
-        "excess_median": -3.0848316335566284,
-        "excess_min": -50.008666292013416
+        "sample": 47449,
+        "excess_win_rate": 34.60346898775528,
+        "excess_mean": -1.9807958451657877,
+        "excess_median": -3.2048051600144234,
+        "excess_min": -50.008665322281956
       },
       {
         "method": "A_1d_capped",
         "state": "Lagging",
-        "sample": 44627,
-        "excess_win_rate": 36.43534183341923,
-        "excess_mean": -1.682226657221705,
-        "excess_median": -2.910457987574999,
-        "excess_min": -49.77220160998711
+        "sample": 45042,
+        "excess_win_rate": 36.48594644998002,
+        "excess_mean": -1.637209602081608,
+        "excess_median": -2.9397807955432453,
+        "excess_min": -49.77220274440324
       },
       {
         "method": "A_1d_capped",
         "state": "Leading",
-        "sample": 32307,
-        "excess_win_rate": 40.019190887423775,
-        "excess_mean": -1.1095741662188763,
-        "excess_median": -2.214144734634116,
-        "excess_min": -52.300738243778675
+        "sample": 32701,
+        "excess_win_rate": 39.82141218922969,
+        "excess_mean": -1.135328559401078,
+        "excess_median": -2.2826033590039208,
+        "excess_min": -52.30073824377871
       },
       {
         "method": "A_1d_capped",
         "state": "Weakening",
-        "sample": 29293,
-        "excess_win_rate": 41.45700337964702,
-        "excess_mean": -0.8035534366063884,
-        "excess_median": -1.8937377666487953,
-        "excess_min": -50.876337432031214
+        "sample": 28773,
+        "excess_win_rate": 42.20971049247558,
+        "excess_mean": -0.6429874544142602,
+        "excess_median": -1.8252350629374137,
+        "excess_min": -50.8763386917354
       }
     ],
     "hot_confirmation_yearly_20d": [
@@ -218,249 +218,249 @@
         "method": "A_1d_capped",
         "year": 2024,
         "confirmation": "confirmed",
-        "sample": 1323,
-        "excess_win_rate": 34.16477702191988,
-        "excess_mean": -2.1108865507370775,
-        "excess_median": -2.707101707344184,
-        "excess_min": -28.092824641550717
+        "sample": 1002,
+        "excess_win_rate": 32.23552894211577,
+        "excess_mean": -2.524161671122413,
+        "excess_median": -3.474407342748104,
+        "excess_min": -28.092824620544842
       },
       {
         "method": "A_1d_capped",
         "year": 2024,
         "confirmation": "unconfirmed",
-        "sample": 15634,
-        "excess_win_rate": 36.945119611104005,
-        "excess_mean": -1.410116616547713,
-        "excess_median": -2.1663036553096315,
-        "excess_min": -51.95855440519295
+        "sample": 13238,
+        "excess_win_rate": 33.184771113461245,
+        "excess_mean": -2.093947497241978,
+        "excess_median": -2.733919725640477,
+        "excess_min": -51.958558717639725
       },
       {
         "method": "A_1d_capped",
         "year": 2025,
         "confirmation": "confirmed",
-        "sample": 2735,
-        "excess_win_rate": 47.714808043875685,
-        "excess_mean": 0.43193464960425504,
-        "excess_median": -0.5312136613877083,
-        "excess_min": -33.02569695549283
+        "sample": 2750,
+        "excess_win_rate": 47.52727272727273,
+        "excess_mean": 0.38014578399481114,
+        "excess_median": -0.6089951763442125,
+        "excess_min": -33.004544396722494
       },
       {
         "method": "A_1d_capped",
         "year": 2025,
         "confirmation": "unconfirmed",
-        "sample": 31087,
-        "excess_win_rate": 36.78386463795156,
-        "excess_mean": -1.4446115415648961,
-        "excess_median": -2.7433985407093853,
-        "excess_min": -28.843387041454783
+        "sample": 31201,
+        "excess_win_rate": 36.755232204096025,
+        "excess_mean": -1.4542625718819713,
+        "excess_median": -2.7538987543921922,
+        "excess_min": -28.843383052839012
       },
       {
         "method": "A_1d_capped",
         "year": 2026,
         "confirmation": "confirmed",
-        "sample": 2632,
-        "excess_win_rate": 37.120060790273556,
-        "excess_mean": -1.6752798164039684,
-        "excess_median": -3.94207730392222,
+        "sample": 2733,
+        "excess_win_rate": 37.943651664837176,
+        "excess_mean": -1.353433146930652,
+        "excess_median": -3.767576972240283,
         "excess_min": -45.32375691657569
       },
       {
         "method": "A_1d_capped",
         "year": 2026,
         "confirmation": "unconfirmed",
-        "sample": 26031,
-        "excess_win_rate": 36.6178786831086,
-        "excess_mean": -2.03858219605724,
-        "excess_median": -3.4474917869794286,
-        "excess_min": -52.300738243778675
+        "sample": 29226,
+        "excess_win_rate": 37.340039690686375,
+        "excess_mean": -1.8078524575866355,
+        "excess_median": -3.1827183321910035,
+        "excess_min": -52.30073824377871
       },
       {
         "method": "B_20d_capped",
         "year": 2024,
         "confirmation": "confirmed",
-        "sample": 1296,
-        "excess_win_rate": 34.49074074074074,
-        "excess_mean": -1.983006935677858,
-        "excess_median": -2.8370632916985326,
-        "excess_min": -26.717650562829277
+        "sample": 976,
+        "excess_win_rate": 30.84016393442623,
+        "excess_mean": -2.5021654610499926,
+        "excess_median": -3.610663738309372,
+        "excess_min": -26.21663883102283
       },
       {
         "method": "B_20d_capped",
         "year": 2024,
         "confirmation": "unconfirmed",
-        "sample": 15541,
-        "excess_win_rate": 35.210089440833926,
-        "excess_mean": -1.7065880240691096,
-        "excess_median": -2.311978535227144,
-        "excess_min": -32.59227683153725
+        "sample": 13158,
+        "excess_win_rate": 31.387748898008816,
+        "excess_mean": -2.3601744317739706,
+        "excess_median": -2.8577429263063,
+        "excess_min": -32.59227680839364
       },
       {
         "method": "B_20d_capped",
         "year": 2025,
         "confirmation": "confirmed",
-        "sample": 2731,
-        "excess_win_rate": 47.125595020139144,
-        "excess_mean": 0.04161022935132195,
-        "excess_median": -0.7512484284411869,
-        "excess_min": -32.80188600345526
+        "sample": 2749,
+        "excess_win_rate": 46.96253182975628,
+        "excess_mean": 0.0055639699383444935,
+        "excess_median": -0.7851966426529522,
+        "excess_min": -32.777563881806934
       },
       {
         "method": "B_20d_capped",
         "year": 2025,
         "confirmation": "unconfirmed",
-        "sample": 31269,
-        "excess_win_rate": 34.43666250919441,
-        "excess_mean": -1.9593141518505417,
-        "excess_median": -3.018948222606821,
-        "excess_min": -29.145474747780987
+        "sample": 31382,
+        "excess_win_rate": 34.4210056720413,
+        "excess_mean": -1.9655451767193906,
+        "excess_median": -3.024042519593373,
+        "excess_min": -29.14547196415548
       },
       {
         "method": "B_20d_capped",
         "year": 2026,
         "confirmation": "confirmed",
-        "sample": 2597,
-        "excess_win_rate": 37.08124759337698,
-        "excess_mean": -1.6332651436837613,
-        "excess_median": -3.8068641206643994,
+        "sample": 2694,
+        "excess_win_rate": 37.89903489235338,
+        "excess_mean": -1.3295898845200982,
+        "excess_median": -3.60748019941437,
         "excess_min": -46.57254080200072
       },
       {
         "method": "B_20d_capped",
         "year": 2026,
         "confirmation": "unconfirmed",
-        "sample": 26118,
-        "excess_win_rate": 36.20874492687036,
-        "excess_mean": -2.057664388477195,
-        "excess_median": -3.2960629591191615,
-        "excess_min": -53.978647098692264
+        "sample": 29297,
+        "excess_win_rate": 36.98672218998532,
+        "excess_mean": -1.8485767832109088,
+        "excess_median": -3.065046352878409,
+        "excess_min": -53.97864709869224
       },
       {
         "method": "C_equal",
         "year": 2024,
         "confirmation": "confirmed",
-        "sample": 1373,
-        "excess_win_rate": 35.906773488710854,
-        "excess_mean": -1.5657150022715656,
-        "excess_median": -2.016682918833357,
-        "excess_min": -21.665863456382027
+        "sample": 1027,
+        "excess_win_rate": 28.237585199610514,
+        "excess_mean": -2.374846836338722,
+        "excess_median": -3.262988356850949,
+        "excess_min": -19.558710208705456
       },
       {
         "method": "C_equal",
         "year": 2024,
         "confirmation": "unconfirmed",
-        "sample": 15527,
-        "excess_win_rate": 36.33670380627294,
-        "excess_mean": -0.6117748737046945,
-        "excess_median": -1.5823112136462592,
-        "excess_min": -26.645498418966728
+        "sample": 13243,
+        "excess_win_rate": 32.17548893755192,
+        "excess_mean": -1.051987886904664,
+        "excess_median": -1.9420158230870954,
+        "excess_min": -26.645497062375988
       },
       {
         "method": "C_equal",
         "year": 2025,
         "confirmation": "confirmed",
-        "sample": 2711,
-        "excess_win_rate": 47.399483585392844,
-        "excess_mean": -0.13863449444527148,
-        "excess_median": -0.5545753977070023,
-        "excess_min": -20.890550981583157
+        "sample": 2724,
+        "excess_win_rate": 47.28340675477239,
+        "excess_mean": -0.15987231375421257,
+        "excess_median": -0.5773324640484634,
+        "excess_min": -20.890550780325444
       },
       {
         "method": "C_equal",
         "year": 2025,
         "confirmation": "unconfirmed",
-        "sample": 31118,
-        "excess_win_rate": 31.174882704543993,
-        "excess_mean": -2.226554420683455,
-        "excess_median": -2.9268006482206177,
-        "excess_min": -22.948802599175377
+        "sample": 31236,
+        "excess_win_rate": 31.16596235113331,
+        "excess_mean": -2.2214808491979254,
+        "excess_median": -2.926479331136944,
+        "excess_min": -22.948801244431216
       },
       {
         "method": "C_equal",
         "year": 2026,
         "confirmation": "confirmed",
-        "sample": 2275,
-        "excess_win_rate": 38.15384615384615,
-        "excess_mean": -1.030561490138721,
-        "excess_median": -2.6416320895192635,
-        "excess_min": -43.177084705169975
+        "sample": 2378,
+        "excess_win_rate": 39.06644238856182,
+        "excess_mean": -0.8112275754040609,
+        "excess_median": -2.533865509888461,
+        "excess_min": -43.17708470516995
       },
       {
         "method": "C_equal",
         "year": 2026,
         "confirmation": "unconfirmed",
-        "sample": 26874,
-        "excess_win_rate": 33.549155317407156,
-        "excess_mean": -2.539720414838401,
-        "excess_median": -3.1072661634445664,
-        "excess_min": -51.54758564912561
+        "sample": 29955,
+        "excess_win_rate": 34.3615423134702,
+        "excess_mean": -2.3355550481678424,
+        "excess_median": -2.9147085129209716,
+        "excess_min": -51.54758564912563
       },
       {
         "method": "D_legacy_uncapped",
         "year": 2024,
         "confirmation": "confirmed",
-        "sample": 1294,
-        "excess_win_rate": 33.925811437403404,
-        "excess_mean": -2.344457329889643,
-        "excess_median": -3.2546006263154794,
-        "excess_min": -30.48937090524949
+        "sample": 965,
+        "excess_win_rate": 32.43523316062176,
+        "excess_mean": -2.7890947722527755,
+        "excess_median": -4.007236869570951,
+        "excess_min": -30.489370908055314
       },
       {
         "method": "D_legacy_uncapped",
         "year": 2024,
         "confirmation": "unconfirmed",
-        "sample": 15679,
-        "excess_win_rate": 36.290579756362014,
-        "excess_mean": -1.5409528891149122,
-        "excess_median": -2.390308856665746,
-        "excess_min": -72.227846976534
+        "sample": 13271,
+        "excess_win_rate": 32.61246326576746,
+        "excess_mean": -2.2298687789974676,
+        "excess_median": -2.983204763071956,
+        "excess_min": -72.22784854603672
       },
       {
         "method": "D_legacy_uncapped",
         "year": 2025,
         "confirmation": "confirmed",
-        "sample": 2730,
-        "excess_win_rate": 46.88644688644688,
-        "excess_mean": 0.6168173919098389,
-        "excess_median": -0.7968184860295602,
-        "excess_min": -33.194129166345455
+        "sample": 2745,
+        "excess_win_rate": 46.63023679417122,
+        "excess_mean": 0.5482305074253429,
+        "excess_median": -0.8417277990629191,
+        "excess_min": -33.195915117202254
       },
       {
         "method": "D_legacy_uncapped",
         "year": 2025,
         "confirmation": "unconfirmed",
-        "sample": 31136,
-        "excess_win_rate": 36.555755395683455,
-        "excess_mean": -1.287440650526125,
-        "excess_median": -3.051243840582163,
-        "excess_min": -71.39915778162893
+        "sample": 31248,
+        "excess_win_rate": 36.53033794162827,
+        "excess_mean": -1.2969743188925158,
+        "excess_median": -3.051507245813323,
+        "excess_min": -71.39915809683934
       },
       {
         "method": "D_legacy_uncapped",
         "year": 2026,
         "confirmation": "confirmed",
-        "sample": 2638,
-        "excess_win_rate": 37.45261561789234,
-        "excess_mean": -1.7441312585833064,
-        "excess_median": -4.297252862813106,
-        "excess_min": -64.87581465308256
+        "sample": 2736,
+        "excess_win_rate": 38.19444444444444,
+        "excess_mean": -1.4312846697254278,
+        "excess_median": -4.041680917651696,
+        "excess_min": -64.70235728430936
       },
       {
         "method": "D_legacy_uncapped",
         "year": 2026,
         "confirmation": "unconfirmed",
-        "sample": 26047,
-        "excess_win_rate": 36.78350673782009,
-        "excess_mean": -2.007880431496612,
-        "excess_median": -3.734838010878605,
-        "excess_min": -62.73438387858905
+        "sample": 29204,
+        "excess_win_rate": 37.43665251335433,
+        "excess_mean": -1.7881575052001353,
+        "excess_median": -3.502379269770939,
+        "excess_min": -62.549261375255696
       }
     ]
   },
   "headline_deltas": {
-    "cap_tail_improvement_pp": 19.927109,
-    "twenty_day_win_rate_delta_pp": -1.41268,
-    "twenty_day_churn_reduction_pp": 6.529296,
-    "hot_confirmation_gain_pp": 4.107839
+    "cap_tail_improvement_pp": 19.92711,
+    "twenty_day_win_rate_delta_pp": -1.369289,
+    "twenty_day_churn_reduction_pp": 6.497595,
+    "hot_confirmation_gain_pp": 4.780056
   },
   "what_is_being_tested": [
     "RRG 四象限與關鍵轉換，是否能提高未來 5／20／60 日絕對與超額報酬。",
